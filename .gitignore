@@ -1,0 +1,21 @@
+﻿# SQL Server database files
+*.bak
+*.mdf
+*.ldf
+*.ndf
+*.trn
+
+# Temporary files
+*.log
+*.tmp
+
+# Private configuration
+.env
+*.local
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
